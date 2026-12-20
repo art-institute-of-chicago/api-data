@@ -1,0 +1,25 @@
+{
+    "id": 245334,
+    "api_model": "products",
+    "api_link": "https://api.artic.edu/api/v1/products/245334",
+    "title": "Oil Pastels 24 Piece Set",
+    "external_sku": 102023,
+    "image_url": "https://shop-images.imgix.net/102023_2.jpg",
+    "web_url": "https://shop.artic.edu/products/102023",
+    "description": "<p>Inspire them early. Spark young artist's creativity with the tools they'll need to create their own masterpieces. 24 oil pastels are nontoxic and acid-free.</p><p>Recommended for ages 5 and up.\u00a0</p>",
+    "price_display": "<p>$10.5 <s>$0</s></p>",
+    "min_compare_at_price": 0,
+    "max_compare_at_price": 0,
+    "min_current_price": 10.5,
+    "max_current_price": 10.5,
+    "artist_ids": [],
+    "artwork_ids": [],
+    "exhibition_ids": [],
+    "source_updated_at": "2026-12-19T08:30:36-06:00",
+    "updated_at": "2026-12-19T23:10:06-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}

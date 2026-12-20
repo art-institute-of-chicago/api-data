@@ -1,0 +1,27 @@
+{
+    "id": 10,
+    "api_model": "sites",
+    "api_link": "https://api.artic.edu/api/v1/sites/10",
+    "title": "Jeff Wall",
+    "description": "Epic and luminous, the work of Jeff Wall has overturned nearly every convention of photography. Meticulously staged and theatrical in scale, Wall\u2019s images have more in common with the grandest history painting of the 18th century and the flickering mesmerism of cinema than with the fleeting, documentary style of much of modern photography. Forty-one works of the Vancouver-based artist, who pioneered the use of the light box as a vehicle for displaying photographs, are included in this major retrospective exhibition, previously installed in the Museum of Modern Art in New York.",
+    "web_url": "http://archive.artic.edu/jeff_wall/",
+    "exhibition_ids": [
+        241
+    ],
+    "exhibition_titles": [
+        "Jeff Wall"
+    ],
+    "artwork_ids": [
+        157160
+    ],
+    "artwork_titles": [
+        "The Flooded Grave"
+    ],
+    "source_updated_at": null,
+    "updated_at": "2026-12-01T03:00:10-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}

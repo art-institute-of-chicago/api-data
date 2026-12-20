@@ -1,0 +1,26 @@
+{
+    "id": "0a465433-12db-e6d3-a199-26d7cb63b0d0",
+    "lake_guid": "0a465433-12db-e6d3-a199-26d7cb63b0d0",
+    "api_model": "texts",
+    "api_link": "https://api.artic.edu/api/v1/texts/0a465433-12db-e6d3-a199-26d7cb63b0d0",
+    "title": "AIC1988Solow_com.pdf",
+    "display_title": null,
+    "type": "text",
+    "alt_text": null,
+    "content": "https://www.artic.edu/assets/0a465433-12db-e6d3-a199-26d7cb63b0d0",
+    "is_multimedia_resource": false,
+    "is_educational_resource": false,
+    "is_teacher_resource": false,
+    "credit_line": null,
+    "content_e_tag": "61bd5b44382bdba5aa8e39256223e362",
+    "artwork_ids": [],
+    "artwork_titles": [],
+    "source_updated_at": "2026-07-06T11:20:08-05:00",
+    "updated_at": "2026-08-27T15:10:51-05:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://www.artic.edu/terms"
+    ]
+}

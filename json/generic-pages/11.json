@@ -1,0 +1,21 @@
+{
+    "id": 11,
+    "api_model": "generic-pages",
+    "api_link": "https://api.artic.edu/api/v1/generic-pages/11",
+    "title": "Museum Floor Plan",
+    "web_url": "https://www.artic.edu/visit/explore-on-your-own/museum-floor-plan",
+    "copy": " Planning your visit? Download our Visitor Guide (in English or Spanish ). Printed Visitor Guides are also available at the museum. If you or someone in your group has sensory sensitivities, consider using our sensory map of the museum as a guide for finding spaces that will likely be quieter and less crowded, as well as spaces with tactile engagements and activities.   Lower Level   First Level   Second Level   Third Level ",
+    "search_tags": [
+        "map",
+        "maps",
+        "guide",
+        "plan"
+    ],
+    "source_updated_at": "2026-10-16T13:11:43-05:00",
+    "updated_at": "2026-12-19T23:39:20-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}

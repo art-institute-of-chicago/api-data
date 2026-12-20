@@ -1,0 +1,14 @@
+{
+    "id": 7,
+    "api_model": "agent-roles",
+    "api_link": "https://api.artic.edu/api/v1/agent-roles/7",
+    "title": "from",
+    "source_updated_at": "2019-05-08T19:05:04-05:00",
+    "updated_at": "2019-05-09T17:01:07-05:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://www.artic.edu/terms"
+    ]
+}

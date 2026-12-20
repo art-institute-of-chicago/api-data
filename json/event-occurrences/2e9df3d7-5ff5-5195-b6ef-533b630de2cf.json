@@ -1,0 +1,27 @@
+{
+    "id": "2e9df3d7-5ff5-5195-b6ef-533b630de2cf",
+    "api_model": "event-occurrences",
+    "api_link": "https://api.artic.edu/api/v1/event-occurrences/2e9df3d7-5ff5-5195-b6ef-533b630de2cf",
+    "title": "Drop-In Sketching (Feb 4)",
+    "title_display": "Drop-In Sketching: Exploring Arts of Africa",
+    "event_id": 6641,
+    "short_description": "This winter, engage with objects from our Arts of Africa collection and focus on drawing strategies that help convey texture and volume.",
+    "description": "<p>This winter, engage with objects from our Arts of Africa collection and focus on drawing strategies that help convey texture and volume. Using graphite pencil as your primary tool, and led by artist Annie Lee, you will hone the ability to depict raised and recessed surfaces on a flat sheet of paper, concentrating on areas of highlight and shadow.</p><p>This program is open to all experience levels. Participants are encouraged to bring their own sketchbooks and pencil(s), as provided materials will be available on a first-come, first-served basis.</p><h2><strong>About the Series</strong></h2><p>Drop-In Sketching: Exploring Arts of Africa is a series of three sessions taking place January 7, February 4, and March 4. Participants are welcome and encouraged to join us for one, two, or all three sessions. While each session is designed to stand on its own, repeat participants will benefit from related prompts and techniques that encourage deeper exploration and growth over the course of the series.</p><h2><strong>What to Expect</strong></h2><p>This program is open to all experience levels. Materials will be provided, but participants are encouraged to bring their own sketchbooks and pencil(s) to ensure availability. ASL interpretation and/or assisted listening devices are available upon request at <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"mailto:access@artic.edu\">access@artic.edu</a>. To learn more about access options visit our <a target=\"\" rel=\"noopener noreferrer nofollow\" class=\"\" href=\"/visit/accessibility\">accessibility page</a>.</p><h2>About the Teaching Artist</h2><p><strong>Annie Lee</strong> is a Korean American painter whose work is rooted in community engagement and social connection. Born in Seoul, Korea, she studied at the Columbus College of Art and Design, earning her BFA in Illustration in 2006, and completed her master of arts in art education at the School of the Art Institute of Chicago in 2024. In 2017 she founded Chicago Moms Art, a weekly painting group that offers Korean mothers a space to connect, create, and express themselves through watercolor and acrylic. She teaches as an act of giving herself to others and aims to inspire a lifelong love of art in the students she works with.</p>",
+    "image_url": "https://artic-web.imgix.net/7b457577-7851-4f7e-928b-c0d423d9b76a/J23543-int-Press300ppi%2C3000px%2CsRGB%2CJPEG.jpg?rect=0%2C211%2C3000%2C1688&auto=format%2Ccompress&fit=crop&crop=faces%2Ccenter&w=1200&h=675",
+    "is_ticketed": false,
+    "is_private": false,
+    "is_sales_button_hidden": false,
+    "start_at": "2027-02-04T12:00:00-06:00",
+    "end_at": "2027-02-04T14:00:00-06:00",
+    "location": "Gallery 227",
+    "button_url": null,
+    "button_text": "Buy Tickets",
+    "button_caption": "<p>Free with museum admission, no registration required</p>",
+    "source_updated_at": "2026-12-03T14:01:57-06:00",
+    "updated_at": "2026-12-19T23:27:16-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}

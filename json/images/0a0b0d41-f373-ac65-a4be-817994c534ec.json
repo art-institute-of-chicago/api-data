@@ -1,0 +1,44 @@
+{
+    "id": "0a0b0d41-f373-ac65-a4be-817994c534ec",
+    "lake_guid": "0a0b0d41-f373-ac65-a4be-817994c534ec",
+    "api_model": "images",
+    "api_link": "https://api.artic.edu/api/v1/images/0a0b0d41-f373-ac65-a4be-817994c534ec",
+    "title": "J39589-int",
+    "display_title": null,
+    "type": "image",
+    "alt_text": null,
+    "content": null,
+    "is_multimedia_resource": false,
+    "is_educational_resource": false,
+    "is_teacher_resource": false,
+    "credit_line": null,
+    "content_e_tag": "a18b67e53b2b04d19e7469fbaf73c63d",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "width": 11519,
+    "height": 8638,
+    "lqip": "data:image/gif;base64,R0lGODlhBwAFAPQAAN7PrdfMttHKvNbPvtjPudnQu9rRveHRreHSsuHTtOfavM/MwtTOwNLOxdLQx9fRxNXRx9PQyNPRydTRyNXSydXSytTSy9XTy9bTytbTy9fUzNbUzdfVztjVzdjVztjWzyH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9MC40NTQ1NDUALAAAAAAHAAUAAAUbYKB9z6dJlWYkhVZVw6EgjOZUBBC8yys8lUYIADs=",
+    "colorfulness": 0,
+    "color": {
+        "h": 211,
+        "l": 56,
+        "s": 8,
+        "percentage": 2.010027585417579e-6,
+        "population": 2
+    },
+    "fingerprint": null,
+    "ahash": null,
+    "phash": null,
+    "artwork_ids": [
+        267214
+    ],
+    "artwork_titles": [
+        "Composition of Suede with Stones and Embroidery"
+    ],
+    "source_updated_at": "2026-12-18T16:25:17-06:00",
+    "updated_at": "2026-12-18T19:30:06-06:00",
+    "license_text": "The data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://www.artic.edu/terms"
+    ]
+}

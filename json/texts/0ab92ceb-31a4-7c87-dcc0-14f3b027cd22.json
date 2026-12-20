@@ -1,0 +1,26 @@
+{
+    "id": "0ab92ceb-31a4-7c87-dcc0-14f3b027cd22",
+    "lake_guid": "0ab92ceb-31a4-7c87-dcc0-14f3b027cd22",
+    "api_model": "texts",
+    "api_link": "https://api.artic.edu/api/v1/texts/0ab92ceb-31a4-7c87-dcc0-14f3b027cd22",
+    "title": "AIC1951PandS60thAn_comb.pdf",
+    "display_title": null,
+    "type": "text",
+    "alt_text": null,
+    "content": "https://www.artic.edu/assets/0ab92ceb-31a4-7c87-dcc0-14f3b027cd22",
+    "is_multimedia_resource": false,
+    "is_educational_resource": false,
+    "is_teacher_resource": false,
+    "credit_line": null,
+    "content_e_tag": "6c66a6d038f98eb0967e226ca528c58f",
+    "artwork_ids": [],
+    "artwork_titles": [],
+    "source_updated_at": "2020-11-25T06:29:06-06:00",
+    "updated_at": "2020-12-11T14:09:53-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://www.artic.edu/terms"
+    ]
+}

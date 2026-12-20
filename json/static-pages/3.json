@@ -1,0 +1,14 @@
+{
+    "id": 3,
+    "api_model": "static-pages",
+    "api_link": "https://api.artic.edu/api/v1/static-pages/3",
+    "title": "Exhibitions",
+    "web_url": "/exhibitions",
+    "source_updated_at": null,
+    "updated_at": "2026-12-19T23:57:02-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}

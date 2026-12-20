@@ -1,0 +1,19 @@
+{
+    "id": 3,
+    "api_model": "sites",
+    "api_link": "https://api.artic.edu/api/v1/sites/3",
+    "title": "Curious Corner",
+    "description": "Curious Corner is an Art Institute of Chicago website designed for children (ages 3\u201312), their friends, and families. Explore and learn about art from around the world. Look closely and investigate artworks. Connect personal experience with artworks through playful, creative activities. Parents and educators of all kinds can also explore related online resources that help foster learning in the home, classroom, and museum. Curious Corner is also available on computer stations in the Vitale Family Room of the Ryan Education Center and in Gallery 10 at the foot of the Grand Staircase.",
+    "web_url": "http://archive.artic.edu/cc/",
+    "exhibition_ids": [],
+    "exhibition_titles": [],
+    "artwork_ids": [],
+    "artwork_titles": [],
+    "source_updated_at": null,
+    "updated_at": "2026-12-01T03:00:08-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "id": "3fdc8ab7-3461-551c-89ae-768a075e1886",
+    "api_model": "event-occurrences",
+    "api_link": "https://api.artic.edu/api/v1/event-occurrences/3fdc8ab7-3461-551c-89ae-768a075e1886",
+    "title": "The Artist's Studio: Pattern Portals",
+    "title_display": null,
+    "event_id": 6646,
+    "short_description": "Inspired by the exhibition Body and Being in African Art, join us in the Art Exchange to explore pattern, symmetry, and balance to create your own commemorative collage.",
+    "description": "<p>Inspired by the exhibition<em> </em><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"/exhibitions/10833/body-and-being-in-african-art\"><em>Body and Being in African Art</em></a>, join us in the Art Exchange to explore pattern, symmetry, and balance to create your own commemorative collage. This project was created by D. Denenge Duyst-Akpem, artist, designer, and professor of African and diaspora art histories.</p><p>Visitors of all ages are invited to stop by the museum\u2019s<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"/ryan-learning-center\"> Ryan Learning Center</a> and choose from a variety of activities: create an art project, explore the Multisensory Gallery, and more.</p><p>El Taller del artista est\u00e1 disponible en espa\u00f1ol.</p>",
+    "image_url": "https://artic-web.imgix.net/0857eb00-6944-47ed-8f3e-d62fec282e4c/2024_RLC_186.JPG?rect=0%2C96%2C5139%2C2892&auto=format%2Ccompress&fit=crop&crop=faces%2Ccenter&w=1200&h=675",
+    "is_ticketed": false,
+    "is_private": false,
+    "is_sales_button_hidden": false,
+    "start_at": "2027-02-14T11:00:00-06:00",
+    "end_at": "2027-02-14T15:00:00-06:00",
+    "location": "Ryan Learning Center",
+    "button_url": null,
+    "button_text": "Buy Tickets",
+    "button_caption": "<p>Free, no registration required</p>",
+    "source_updated_at": "2026-12-14T16:34:51-06:00",
+    "updated_at": "2026-12-19T23:27:10-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}

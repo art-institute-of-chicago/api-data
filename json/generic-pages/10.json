@@ -1,0 +1,16 @@
+{
+    "id": 10,
+    "api_model": "generic-pages",
+    "api_link": "https://api.artic.edu/api/v1/generic-pages/10",
+    "title": "JourneyMaker",
+    "web_url": "https://www.artic.edu/visit/whos-visiting/families-2/journeymaker",
+    "copy": " With JourneyMaker, an innovative digital interactive, you can create your own one-of-a-kind adventure with works of art from the Art Institute's collection. Drop into the Ryan Learning Center and choose from eight different story lines to create a personalized family museum tour. JourneyMaker equips you with your own customized guide to artworks you select, offering creative ideas for looking at and responding to art together. With thousands of possible journey combinations, the museum is never the same place twice. Whether you\u2019re first-time visitors or a frequent museum-going family, you\u2019ll discover the Art Institute afresh with JourneyMaker. JourneyMaker est\u00e1 disponible en espa\u00f1ol. JourneyMaker \u6709\u4e2d\u6587\u7248\u672c\u3002   Generous support for JourneyMaker is provided by the Woman\u2019s Board of the Art Institute of Chicago. Learn More ",
+    "search_tags": [],
+    "source_updated_at": "2026-12-02T11:25:53-06:00",
+    "updated_at": "2026-12-19T23:39:08-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}
