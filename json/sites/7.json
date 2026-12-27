@@ -1,0 +1,27 @@
+{
+    "id": 7,
+    "api_model": "sites",
+    "api_link": "https://api.artic.edu/api/v1/sites/7",
+    "title": "Girodet: Romantic Rebel",
+    "description": "Girodet: Romantic Rebel is the first retrospective in the United States devoted to the works of gifted French painter Anne-Louis Girodet de Roussy-Trioson (1767\u20131824). The exhibition assembles more than 100 seminal works (about 60 paintings and 40 drawings) that demonstrate the artist\u2019s impressive range as a painter as well as a draftsman.",
+    "web_url": "http://archive.artic.edu/girodet/",
+    "exhibition_ids": [
+        110
+    ],
+    "exhibition_titles": [
+        "Girodet: Romantic Rebel"
+    ],
+    "artwork_ids": [
+        147061
+    ],
+    "artwork_titles": [
+        "Phaedre, Having Declared Her Passion, Attempts to Kill Herself with the Sword of Hippolytus"
+    ],
+    "source_updated_at": null,
+    "updated_at": "2026-12-01T03:00:09-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}

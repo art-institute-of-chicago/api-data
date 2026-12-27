@@ -1,0 +1,19 @@
+{
+    "id": 6,
+    "api_model": "sites",
+    "api_link": "https://api.artic.edu/api/v1/sites/6",
+    "title": "The Gates of Paradise: Lorenzo Ghiberti's Renaissance Masterpiece",
+    "description": "In 1425 Lorenzo Ghiberti was commissioned to design a pair of bronze doors for Florence's Baptistery. He labored on the task for 27 years, fashioning a masterpiece that Michelangelo called \"truly worthy to be the Gates of Paradise\" for its remarkable beauty and grandeur. For the past 25 years, Ghiberti's gates have undergone extensive conservation, which is now nearing completion. To celebrate the conclusion of this arduous project, three relief panels from the Gates of Paradise and sections of the doors' frieze have traveled to North America. This exhibition affords viewers a once-in-a-lifetime opportunity to observe Ghiberti's work up close before the individual elements are reintegrated with the rest of the door frame and put on permanent display in a hermetically sealed room in the museum of the Florence Cathedral (Museo dell'Opera del Duomo), never to travel again.",
+    "web_url": "http://archive.artic.edu/ghiberti/",
+    "exhibition_ids": [],
+    "exhibition_titles": [],
+    "artwork_ids": [],
+    "artwork_titles": [],
+    "source_updated_at": null,
+    "updated_at": "2026-12-01T03:00:09-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}

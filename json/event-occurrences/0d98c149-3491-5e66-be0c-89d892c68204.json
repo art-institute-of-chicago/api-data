@@ -1,0 +1,27 @@
+{
+    "id": "0d98c149-3491-5e66-be0c-89d892c68204",
+    "api_model": "event-occurrences",
+    "api_link": "https://api.artic.edu/api/v1/event-occurrences/0d98c149-3491-5e66-be0c-89d892c68204",
+    "title": "Luminary Curator's Choice: Albrecht D\u00fcrer\u2014Renaissance",
+    "title_display": "Curator's Choice: <i>Albrecht D\u00fcrer\u2014Renaissance</i>",
+    "event_id": 6656,
+    "short_description": "Luminary are invited to join curator Jamie Gabbarelli for insights into the work of German Renaissance painter and printmaker Albrecht D\u00fcrer. Enjoy a glass of wine and an introduction to the exhibition followed by time in the galleries.",
+    "description": "<p>Luminary are invited to join curator Jamie Gabbarelli for insights into the work of German Renaissance painter and printmaker Albrecht D\u00fcrer. Enjoy a glass of wine and an introduction to the exhibition followed by time in the galleries for close-looking as you continue the conversation on D\u00fcrer's meticulous technique and captivating compositions.&nbsp;</p><p>The first and most comprehensive presentation of D\u00fcrer\u2019s work at the Art Institute in over five decades, <em>Albrecht D\u00fcrer: Renaissance</em> surveys the breadth of the artist's career as a printmaker and art theorist\u2014a remarkable artistic journey that unfolded at a time of profound cultural, artistic, and spiritual change in Europe. Featuring works drawn entirely from the museum's permanent collection, including more than 90 prints and illustrated books as well as a rare early drawing, it offers a close look at D\u00fcrer\u2019s extraordinary technical skill, inventive compositions, and lasting influence on Renaissance art.<br></p><p>This event is open exclusively to Luminary members and requires advance registration. The event occurs when the museum is closed to the public. Registered guests will receive entry instructions in advance of the program.&nbsp;</p><h2><strong>About the Curator</strong></h2><p><strong>Contact Us</strong></p><p>Interested in joining Luminary? <a href=\"/support-us/membership/luminary-levels\" rel=\"noopener noreferrer\">Learn more</a> about this dedicated community of art enthusiasts, and reach out to us at luminary@artic.edu or (312) 443-3735 to begin enjoying the benefits of membership\u2014including exclusive opportunities with artists and curators, behind-the-scene tours, VIP tickets, and invitations to travel.</p>",
+    "image_url": "https://artic-web.imgix.net/05245937-8dee-40df-997b-f14681bc20dd/J39036-int-Web72ppi%2C2000px%2CsRGB%2CJPEG.jpg?rect=0%2C381%2C1301%2C735&auto=format%2Ccompress&fit=crop&crop=faces%2Ccenter&w=1200&h=678",
+    "is_ticketed": true,
+    "is_private": false,
+    "is_sales_button_hidden": true,
+    "start_at": "2027-04-20T18:00:00-05:00",
+    "end_at": "2027-04-20T19:30:00-05:00",
+    "location": "Fullerton Hall, Galleries 124\u2013127, and the Woman\u2019s Board Grand Staircase",
+    "button_url": "https://sales.artic.edu/Events/Event/33291?date=4/20/2027",
+    "button_text": "Register",
+    "button_caption": "<p>Registration required, $35 per person</p><p>Contact luminary@artic.edu to register.</p>",
+    "source_updated_at": "2026-12-22T12:37:30-06:00",
+    "updated_at": "2026-12-26T23:27:05-06:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response may be protected by copyright, and other restrictions, of the Art Institute of Chicago and third parties. You may use this data for noncommercial educational and personal use and for \"fair use\" as authorized under law, provided that you also retain all copyright and other proprietary notices contained on the materials and cite the author and source of the materials.",
+    "license_links": [
+        "https://www.artic.edu/terms"
+    ]
+}

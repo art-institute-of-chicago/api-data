@@ -1,0 +1,47 @@
+{
+    "id": 2,
+    "api_model": "agents",
+    "api_link": "https://api.artic.edu/api/v1/agents/2",
+    "title": "Antiquarian Society",
+    "sort_title": "Antiquarian Society",
+    "alt_titles": [
+        "Art Institute of Chicago Antiquarian Society",
+        "A.I.C. Antiquarian Society",
+        "Decorative Arts Society",
+        "Chicago Society of Decorative Art"
+    ],
+    "is_artist": true,
+    "agent_type_id": 4,
+    "agent_type_title": "Museum Dept/Society",
+    "birth_date": null,
+    "death_date": null,
+    "description": null,
+    "ulan_id": null,
+    "vocab_ids": [],
+    "wikidata_id": null,
+    "archives": [],
+    "suggest_autocomplete_all": {
+        "input": [
+            "Antiquarian Society",
+            "Antiquarian Society",
+            "Art Institute of Chicago Antiquarian Society",
+            "A.I.C. Antiquarian Society",
+            "Decorative Arts Society",
+            "Chicago Society of Decorative Art"
+        ],
+        "weight": 2,
+        "contexts": {
+            "groupings": [
+                "title"
+            ]
+        }
+    },
+    "source_updated_at": "2026-01-28T18:20:01-06:00",
+    "updated_at": "2026-10-22T13:30:34-05:00",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "license_text": "The data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://www.artic.edu/terms"
+    ]
+}

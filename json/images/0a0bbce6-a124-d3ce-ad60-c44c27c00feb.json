@@ -1,0 +1,40 @@
+{
+    "id": "0a0bbce6-a124-d3ce-ad60-c44c27c00feb",
+    "lake_guid": "0a0bbce6-a124-d3ce-ad60-c44c27c00feb",
+    "api_model": "images",
+    "api_link": "https://api.artic.edu/api/v1/images/0a0bbce6-a124-d3ce-ad60-c44c27c00feb",
+    "title": "IMG_0276",
+    "display_title": null,
+    "type": "image",
+    "alt_text": null,
+    "content": null,
+    "is_multimedia_resource": false,
+    "is_educational_resource": false,
+    "is_teacher_resource": false,
+    "credit_line": null,
+    "content_e_tag": "de6c4db73075079e3d5a89d9f5a87f34",
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "width": 5712,
+    "height": 4284,
+    "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAE1MP1RMPmBePXFfT4uGaKmaeKydf4uOjKmdgaydgaudjK6ihrinja+ilKSgm6WmnrCjkLernKilpKmmpKeqrLOtqbSvqbaxq6eus6ewusG7rsC6sq21wLi+xMHDxsTHzMvMys7NytPQxwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9MC40NTQ1NDUALAAAAAAHAAUAAAYhQM0CYSgkGCKCYBAAQEKYh4NyUIA4n07GE9lcLJNJpREEADs=",
+    "colorfulness": 0,
+    "color": {
+        "h": 39,
+        "l": 52,
+        "s": 19,
+        "percentage": 0.0025336932158484308,
+        "population": 620
+    },
+    "fingerprint": null,
+    "ahash": null,
+    "phash": null,
+    "artwork_ids": [],
+    "artwork_titles": [],
+    "source_updated_at": "2025-10-06T09:25:36-05:00",
+    "updated_at": "2026-10-01T21:45:33-05:00",
+    "license_text": "The data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://www.artic.edu/terms"
+    ]
+}
